@@ -1,0 +1,15 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "A simple task manager with CLI and web dashboard",
+  "main": "src/server.js",
+  "bin": {
+    "tasks": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js"
+  },
+  "keywords": ["task", "manager", "cli", "productivity"],
+  "license": "MIT"
+}
